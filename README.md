@@ -4,6 +4,8 @@ Search Australian tax law, ATO public rulings and ATO guidance from Claude, Chat
 
 Address: `https://tax-au.acquill.com/mcp` (Streamable HTTP)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-etchedy-acquill-australian-tax-13354776/badge.svg)](https://www.tensorblock.co/mcp/servers/github-etchedy-acquill-australian-tax-13354776)
+
 ## What it covers
 
 - Fifteen tax Acts and regulations, section by section, from the Federal Register of Legislation.
