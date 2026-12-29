@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "acquill-australian-tax",
+  "displayName": "Acquill Australian Tax",
+  "version": "1.0.0",
+  "description": "Australian tax research: tax Acts, ATO public rulings, ATO guidance and dated rates, cited.",
+  "author": {
+    "name": "Acquill (Meralvox Inc.)",
+    "url": "https://acquill.com"
+  },
+  "homepage": "https://acquill.com/australian-tax-connector",
+  "repository": "https://github.com/Etchedy/acquill-australian-tax",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://tax-au.acquill.com/privacy",
+  "termsOfServiceUrl": "https://tax-au.acquill.com/terms",
+  "keywords": [
+    "tax",
+    "australia",
+    "ato",
+    "gst",
+    "accounting",
+    "mcp"
+  ]
+}

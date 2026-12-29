@@ -1,0 +1,10 @@
+{
+  "name": "acquill-australian-tax",
+  "version": "1.0.0",
+  "description": "Australian tax research: tax Acts, ATO public rulings, ATO guidance and dated rates, cited.",
+  "mcpServers": {
+    "acquill-australian-tax": {
+      "httpUrl": "https://tax-au.acquill.com/mcp"
+    }
+  }
+}
