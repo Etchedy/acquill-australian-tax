@@ -1,0 +1,27 @@
+{
+  "name": "acquill-australian-tax",
+  "displayName": "Acquill Australian Tax",
+  "version": "1.1.0",
+  "description": "Australian tax research and calculators: Acts, ATO rulings and guidance, dated rates, cited.",
+  "author": {
+    "name": "Acquill",
+    "email": "hello@acquill.com"
+  },
+  "homepage": "https://acquill.com/australian-tax-connector",
+  "repository": "https://github.com/Etchedy/acquill-australian-tax",
+  "license": "MIT",
+  "keywords": [
+    "tax",
+    "australia",
+    "ato",
+    "gst",
+    "accounting",
+    "mcp"
+  ],
+  "logo": "marketplace/logo.png",
+  "mcpServers": {
+    "acquill-australian-tax": {
+      "url": "https://tax-au.acquill.com/mcp"
+    }
+  }
+}
