@@ -2,8 +2,8 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "acquill-australian-tax",
   "displayName": "Acquill Australian Tax",
-  "version": "1.0.0",
-  "description": "Australian tax research: tax Acts, ATO public rulings, ATO guidance and dated rates, cited.",
+  "version": "1.1.0",
+  "description": "Australian tax research and calculators: Acts, ATO rulings and guidance, dated rates, cited.",
   "author": {
     "name": "Acquill (Meralvox Inc.)",
     "url": "https://acquill.com"

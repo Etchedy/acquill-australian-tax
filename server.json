@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.acquill.tax/australian-tax",
   "title": "Acquill Australian Tax",
-  "description": "Australian tax research: tax Acts, ATO public rulings, ATO guidance and dated rates, cited.",
+  "description": "Australian tax research and calculators: Acts, ATO rulings and guidance, dated rates, cited.",
   "repository": {
     "url": "https://github.com/Etchedy/acquill-australian-tax",
     "source": "github"
   },
   "websiteUrl": "https://tax-au.acquill.com",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
